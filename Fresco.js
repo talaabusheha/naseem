@@ -25669,16 +25669,16 @@ function Z9({ name1: e, name2: t, showText: n, onVideoEnded: r }) {
       }),
       u.jsxs("div", {
         className:
-          "fresco-hero-inner absolute inset-0 z-20 flex flex-col items-center justify-start text-center px-6 transition-opacity ease-out pointer-events-none",
+          "fresco-hero-inner absolute inset-0 z-20 flex flex-col items-center text-center px-6 transition-opacity ease-out pointer-events-none",
         style: { opacity: s ? 1 : 0, transitionDuration: "1800ms" },
         children: [
           u.jsxs("h2", {
             className:
-              "fresco-hero-names relative font-display font-normal md:text-6xl leading-none mb-2 text-4xl text-foreground flex flex-col items-center",
+              "fresco-hero-names relative font-display font-normal md:text-6xl leading-none text-5xl text-foreground flex flex-col items-center",
             children: [
               u.jsx("span", { children: e }),
               u.jsx("span", {
-                className: "text-[0.5em] leading-none my-1 md:my-2",
+                className: "text-[0.5em] leading-none my-1.5 md:my-2",
                 children: "و",
               }),
               u.jsx("span", { children: t }),
@@ -25686,7 +25686,7 @@ function Z9({ name1: e, name2: t, showText: n, onVideoEnded: r }) {
           }),
           u.jsxs("p", {
             className:
-              "relative font-body md:text-xs text-foreground max-w-[260px] md:max-w-xs leading-snug text-[11px]",
+              "relative font-body md:text-sm text-foreground max-w-[260px] md:max-w-xs leading-relaxed text-xs",
             children: [
               "يسعدنا دعوتكم ",
               u.jsx("br", {}),
@@ -25695,7 +25695,7 @@ function Z9({ name1: e, name2: t, showText: n, onVideoEnded: r }) {
           }),
           u.jsxs("div", {
             className:
-              "relative mt-3 mb-2 text-foreground flex flex-col items-center",
+              "relative text-foreground flex flex-col items-center",
             children: [
               u.jsx("img", {
                 src: Lw.url,
@@ -25713,35 +25713,40 @@ function Z9({ name1: e, name2: t, showText: n, onVideoEnded: r }) {
               }),
               u.jsx("span", {
                 className:
-                  "font-body text-[11px] md:text-xs opacity-85",
+                  "font-body text-xs md:text-sm opacity-85",
                 children: "يناير",
               }),
               u.jsx("span", {
                 className:
-                  "font-display leading-none md:text-6xl text-4xl mt-0.5",
+                  "font-display leading-none md:text-7xl text-5xl mt-1",
                 children: "30",
               }),
               u.jsx("span", {
                 className:
-                  "font-body text-[10px] md:text-[11px] mt-0.5 opacity-80",
+                  "font-body text-[11px] md:text-xs mt-1 opacity-80",
                 children: "السبت",
               }),
               u.jsx("span", {
                 className:
-                  "font-body text-[11px] md:text-xs mt-0 opacity-85",
+                  "font-body text-xs md:text-sm mt-0.5 opacity-85",
                 children: "2027",
               }),
             ],
           }),
-          u.jsx("p", {
-            className:
-              "relative font-body text-[11px] md:text-xs text-foreground mt-2",
-            children: "يُقام الحفل في",
-          }),
-          u.jsx("p", {
-            className:
-              "relative font-display md:text-2xl text-foreground mt-1 text-[15px] leading-snug max-w-[232px] md:max-w-sm",
-            children: "غزة - قاعة الماسة - شاطئ بحر غزة",
+          u.jsxs("div", {
+            className: "relative flex flex-col items-center",
+            children: [
+              u.jsx("p", {
+                className:
+                  "font-body text-xs md:text-sm text-foreground opacity-85",
+                children: "يُقام الحفل في",
+              }),
+              u.jsx("p", {
+                className:
+                  "font-display md:text-2xl text-foreground mt-1 text-lg leading-snug max-w-[260px] md:max-w-sm",
+                children: "غزة - قاعة الماسة - شاطئ بحر غزة",
+              }),
+            ],
           }),
         ],
       }),
@@ -25788,7 +25793,7 @@ function Y9({ isMuted: e, onToggle: t }) {
 const Q9 = 1,
   J9 = "4b7ab0e5-8c14-4129-80f2-347b1d3144a8",
   X9 = "42dba390-d982-4774-81c0-98b616915b9a",
-  e6 = "./assets/semo-fireflies.mp3",
+  e6 = "",
   t6 =
     "a/v1/42dba390-d982-4774-81c0-98b616915b9a/4b7ab0e5-8c14-4129-80f2-347b1d3144a8/semo-fireflies.mp3",
   n6 = "semo-fireflies.mp3",
@@ -25809,39 +25814,9 @@ const Q9 = 1,
 let St = null,
   Fw = !1;
 function a6() {
-  const [e, t] = m.useState(!1),
-    [n, r] = m.useState(!1),
-    s = m.useRef(null);
-  m.useEffect(() => {
-    St || ((St = new Audio(o6.url)), (St.loop = !0), (St.volume = 0.5)),
-      (s.current = St);
-    const a = () => r(!0),
-      l = () => r(!1);
-    return (
-      St.addEventListener("play", a),
-      St.addEventListener("pause", l),
-      r(!St.paused),
-      t(St.muted),
-      () => {
-        St == null || St.removeEventListener("play", a),
-          St == null || St.removeEventListener("pause", l);
-      }
-    );
-  }, []);
-  const i = m.useCallback(() => {
-      if (s.current && !Fw) {
-        Fw = !0;
-        const a = s.current.play();
-        a &&
-          a.catch(() => {
-            console.log("Autoplay prevented");
-          });
-      }
-    }, []),
-    o = m.useCallback(() => {
-      s.current && ((s.current.muted = !s.current.muted), t(s.current.muted));
-    }, []);
-  return { isMuted: e, isPlaying: n, startMusic: i, toggleMute: o };
+  const i = m.useCallback(() => {}, []),
+    o = m.useCallback(() => {}, []);
+  return { isMuted: !0, isPlaying: !1, startMusic: i, toggleMute: o };
 }
 const l6 = "Asia/Gaza";
 function c6(e) {

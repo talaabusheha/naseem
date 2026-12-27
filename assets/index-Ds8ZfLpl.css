@@ -3,10 +3,10 @@
 html[lang="ar"] body,html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,html[lang="ar"] h5,html[lang="ar"] h6,html[lang="ar"] p,html[lang="ar"] span,html[lang="ar"] a,html[lang="ar"] button,html[lang="ar"] label,html[lang="ar"] input,html[lang="ar"] textarea{letter-spacing:0!important}
 html[lang="ar"] .italic{font-style:normal}
 html[lang="ar"] .pl-\[0\.34em\],html[lang="ar"] .pl-\[0\.32em\],html[lang="ar"] .pl-\[0\.3em\]{padding-left:0}
-.fresco-hero-inner{padding-top:21.5vh}
-@media (min-width:768px){.fresco-hero-inner{padding-top:21.5vh}}
-.fresco-hero-names{padding-top:1.25rem}
-@media (min-width:768px){.fresco-hero-names{padding-top:1.5rem}}
+.fresco-hero-inner{padding-top:21vh;padding-bottom:24vh;justify-content:space-evenly}
+@media (min-width:768px){.fresco-hero-inner{padding-top:21vh;padding-bottom:24vh}}
+.fresco-hero-names{padding-top:0}
+@media (min-width:768px){.fresco-hero-names{padding-top:0}}
 .fresco-countdown-frame{position:relative;left:0;transform:none;width:88vw;max-width:478px;margin-left:auto;margin-right:auto;margin-top:34px}
 @media (min-width:768px){.fresco-countdown-frame{width:100%;margin-top:42px}}
 .fresco-story-section{padding-top:64px;padding-bottom:175px}
